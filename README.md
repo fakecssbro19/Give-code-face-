@@ -1,6 +1,8 @@
 # Give-code-face-
 Name: Richard Ofori Addo-Gyane
+
 Cohort: C
+
 Chosen Brief: TroTro fare Estimator
 
 distance= float(input("Enter distance in km:"))
@@ -29,6 +31,7 @@ Link to App:
 1. Which parts of your Python code (calculations, conditions, input checks) can you still recognise in the app, and which disappeared or changed?
 
 I can recognize the input fields, calculation needed to assess the pierce of fare, conditions and output. The input checking is also visible because when entering field outside of the range of values utilized, for example -1km, the app displayed “invalid input”
+
 2. Did the app ever give a different answer from your Python? What caused it, and how did you find out?
 I made various mistakes in the coding process. For instance I multiplied the fare by 4 instead of the distance by 4. This led to many gruelling attempts to rectify the mistake made a functioning program
 
