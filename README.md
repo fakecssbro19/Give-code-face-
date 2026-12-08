@@ -21,3 +21,4 @@ else:
     print("The fare for your tro-tro fare is GHS", fare)
     
     
+[image alt](https://github.com/fakecssbro19/Give-code-face-/blob/main/Screenshot%202026-12-07%20233746.png?raw=true)
