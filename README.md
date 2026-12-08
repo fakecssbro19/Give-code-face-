@@ -26,6 +26,8 @@ else:
     
     print("The fare for your tro-tro fare is GHS", fare)
 
+![image alt](https://github.com/fakecssbro19/Give-code-face-/blob/main/Screenshot%202026-12-08%20002951.png)
+
 Link to App: 
 
 1. Which parts of your Python code (calculations, conditions, input checks) can you still recognise in the app, and which disappeared or changed?
