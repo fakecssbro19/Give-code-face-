@@ -43,6 +43,8 @@ The AI created a colourful visual interface with drop-down menus and “calculat
 4. Who could actually use this app, and what would you need to change before giving it to them?
 Students, tro-tro workers, and other passengers can use this to estimate how their transport fare via an automated system in contrast in having to manually do it. I would need to improve the design by making more easy to use to not strain users, this would require further testing and evaluation.
 
+![image alt](https://github.com/fakecssbro19/Give-code-face-/blob/main/Screenshot%202026-12-08%20004731.png)
+
  For this assignment i utilized both ChatGPT proofreading and ClaudeAI for app development
 CHATGPT
 Prompt 1-  “What mistake occurred for me to get a syntax error”
