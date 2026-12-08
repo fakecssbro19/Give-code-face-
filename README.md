@@ -45,16 +45,7 @@ Students, tro-tro workers, and other passengers can use this to estimate how the
 
 ![image alt](https://github.com/fakecssbro19/Give-code-face-/blob/main/Screenshot%202026-12-08%20004731.png)
 
- For this assignment i utilized both ChatGPT proofreading and ClaudeAI for app development
-CHATGPT
-Prompt 1-  “What mistake occurred for me to get a syntax error”
-Prompt 2- “Create a flowchart based on the image i've given you”
-Prompt 3- “Check to see if there are any further mistakes
-
-CLAUDEAI
-Prompt 4- “Here is my Python program. Build a simple, mobile-friendly web page that does exactly the same thing. Keep every rule, number and condition from my code the same. Don't add new features. 
-Prompt 5- Change the layout and colour scheme of the app
-   
-   
+    
 ![image alt](https://github.com/fakecssbro19/Give-code-face-/blob/main/Screenshot%202026-12-07%20233746.png?raw=true)
+
 ![image alt](https://github.com/fakecssbro19/Give-code-face-/blob/main/Screenshot%202026-12-07%20233638.png)
